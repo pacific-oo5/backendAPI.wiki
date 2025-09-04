@@ -5,7 +5,6 @@
 - [Технологии](Technologies)  
 - [Архитектура](Architecture)  
 - [Установка](Installation)  
-- [Telegram интеграция](Telegram)  
 - [Roadmap улучшений](Roadmap)  
 
 ---
